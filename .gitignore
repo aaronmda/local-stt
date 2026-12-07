@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+
+# runtime output
+transcripts/
+*.wav
+*.mp3
+*.m4a
+*.srt
